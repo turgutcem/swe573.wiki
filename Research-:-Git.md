@@ -75,7 +75,7 @@ So at this point , if `git checkout master` and `git merge experiment` commands 
 ## 4-References
 
 1. Very useful git and github cheat sheet : https://training.github.com/downloads/github-git-cheat-sheet/
-2. Extremely educative to understand the internals , especially the **directed acyclic graph** nature of branches, and pointers like HEAD.
+2. Git for ages 4 and up(https://www.youtube.com/watch?v=1ffBJ4sVUb4) Extremely educative to understand the internals , especially the **directed acyclic graph** nature of branches, and pointers like HEAD.
 3. A nice udemy course but not free : https://www.udemy.com/course/git-complete/
 4. https://en.wikipedia.org/wiki/Git
 5. https://en.wikipedia.org/wiki/Distributed_version_control
