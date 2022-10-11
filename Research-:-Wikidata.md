@@ -36,7 +36,7 @@ The resulting set can be seen from the image below(this is html output of the re
 
 For learning how to build more complex queries , the tutorials mentioned above and references mentioned below can be used. 
 
-### 3- References
+### 4- References
 
 1. https://en.wikipedia.org/wiki/Linked_data
 2. https://en.wikipedia.org/wiki/Open_data
