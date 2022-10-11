@@ -11,6 +11,12 @@ Wikidata is a central storage repository.It consists mainly of **items** and eac
 |Q38545|P37|Q256|
 |Adana|Official Language|Turkish|
 
+Wikidata is not about the truth! It presents what the external sources say about different items and filter them to decide for wikidata which sources actually are trustable.There are many external authority resource databases,investigating them is out of the scope of this research,but still, one can find out some **references** from a statement's reference section.
+
+### 3- Querying Wikidata with SPARQL
+
+It is possible to examine Wikidata from it's own query service(https://query.wikidata.org/)
+
 
 https://en.wikipedia.org/wiki/Linked_data
 https://en.wikipedia.org/wiki/Open_data
