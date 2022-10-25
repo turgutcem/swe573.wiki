@@ -94,7 +94,19 @@ Turgut , again and again, searched for NLP in the search bar so he can find out 
  
 ## **Scenario 4:**  
 
-Turgut , unfortunately again , was bored and he was browsing through topic to topic which he found on his home page. The topics that are followed by his friends and users that follow the same topic with him are suggested to him too ; so he sends some follow requests to people and follow some topics that he finds interesting.    
+Turgut , unfortunately again , was bored and he was browsing through topic to topic which he found on his home page. The topics that are followed by his friends and users that follow the same topic with him are suggested to him too ; so he sends some follow requests to people and follow some topics that he finds interesting.   
+
+# 3- Mockups 
+### Signup Page
+![image](https://user-images.githubusercontent.com/65088256/197796357-b92590b5-789c-4f9a-91bb-497c63e39920.png)
+
+### Login Page
+![image](https://user-images.githubusercontent.com/65088256/197798886-9b170f13-8264-4571-96df-ee3f872aa7ca.png)
+
+
+ 
+
+ 
 
 
 
