@@ -8,3 +8,8 @@ The end product should satisfy 3 main goals :
 > 3. The **content**s collected from other sources should be grouped in a meaningful,structured way, in order to help those who **search** for a particular **content**, or **recommend contents** for those who are **browsing**.
 
 Briefly , our product is a social media website where users bring information , turn them into a content , tag them so they can be found ,share them and interact with other users within the scope of the contents.  
+
+**Q2-** _Who exactly will be the users of the product?_
+
+It can be anyone who wants to gather 
+
