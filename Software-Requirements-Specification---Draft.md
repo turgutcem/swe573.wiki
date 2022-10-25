@@ -73,6 +73,29 @@ With an email and a password , and that's all . Whenever she/he needs , she/he s
 
 Yes , they should be notified within the website and also an email must be sent to them .  
 
+**Q14-** _Will there be any other kind of interactions between users?_ 
+
+They can be able to give an upvote or a downvote to a post .  
+
+# 2- Software Use Case Scenarios
+
+## **Scenario 1:**  
+
+Our user , a graduate student in software engineering department named Turgut , signs up and logs in to our website . He encounters with topics and users that he might want to follow . He follows the topic #MachineLearning. He sees many posts and discussions under these posts, and engage with these discussions by commenting to them . He finds out related Reddit posts . 
+
+## **Scenario 2:**  
+
+Turgut , again , was browsing in Reddit and find a useful post related to Deep Learning. He wants to share and discuss this with other users . He goes to our website , give the url , expose the related content , and put his own thoughts on top of the post . He labels the post with #MachineLearning and makes its accessibility as public so anyone who wants to discuss can join. 
+
+## **Scenario 3:**  
+
+Turgut , again and again, searched for NLP in the search bar so he can find out where other users used this word and/or is there such a topic/tag/label that he can find useful contents related to it.  
+
+ 
+## **Scenario 4:**  
+
+Turgut , unfortunately again , was bored and he was browsing through topic to topic which he found on his home page. The topics that are followed by his friends and users that follow the same topic with him are suggested to him too ; so he sends some follow requests to people and follow some topics that he finds interesting.    
+
 
 
 
