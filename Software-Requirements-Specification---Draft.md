@@ -29,7 +29,38 @@ They copy the URL and share it , but the content exposed in the platform is not 
 
 **Q5-** _How does posts/contents look like, how are they structured?_  
 
-It contains the media , text , link embedded in the URL . Users can add their own comment and link it to this post . Users can tag/label them . These 3 are the main components of a post . Other users also can comment under the post , which is another component .    
+It contains the media , text , link embedded in the URL . Users can add their own comment and link it to this post . Users can tag/label them , and might also use whatever labeled to them in their own platform . These 3 are the main components of a post . Other users also can comment under the post , which is another component .  
+
+**Q6-** _How should other users reach the content? Is every content reachable for all users?_  
+
+No, not every content is reachable for users other than the publisher. Users who publish the content can manage the privacy settings of the content as follows : 
+
+1. Do not show the content to anyone . (private)
+2. Show only to the users I am related . (default)
+3. Show everyone . (public) 
+
+      
+**Q7-** _What does related mean?_ 
+
+It means that a user let other user to follow herself/himself. This action lets the follower to see and do comments on what was published. 
+
+**Q8-** _So a user can either collect private content for themselves, or share them with their followers. What about search functionality? Does it bring the posts/labels/comments from the one's that we follow? _
+
+Search functionality , as stated in the question , can be used to search anything in the website . The result set of search can contain:  
+
+1. Posts/comments/labels that are published by the users that we follow and configured as default(described above).
+2. Posts/comments/labels that are published by the users that we do not follow and configured as public(described above). 
+
+Further functionality can be added later , such as , bring me the posts related to this from facebook , but this is not included in our minimum viable product .  
+
+**Q9-** _How does search functionality work? What are the expected results from searching anything?_
+
+You search a word , it brings the comments , labels and posts including this word . Labels, in this case, will serve as a semantical relation between what is searched and the content .    
+ 
+**Q10-** _What about browse functionality?_ 
+
+Users should be able to browse topics, in our case , labels , so she/he can dive into one and see what other users published , according to the rule of reachability described above .  
+
 
 
 
