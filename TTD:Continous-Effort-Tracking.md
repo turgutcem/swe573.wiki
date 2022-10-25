@@ -10,3 +10,23 @@
 | Wikidata Research | Research | 3 hours |
 |SPARQL Tutorial|Research|1 hours|
 |Wikidata Research Documentation|Documentation|1 hours|
+
+### Week 2 : 11/10/2022 - 18/10/2022 
+
+| Task | Type of work | Duration |
+| ------------- | ------------- | ------------- |
+| Software Requirement Elicitation research  |  Research | 2 hours |
+| Software Requirement Elicitation documentation  |  Documentation | 1.5 hours |
+
+I was ill this week , so I did not study enough the complete the given tasks , so they become next week's task unfortunately .  
+
+### Week 3 : 18/10/2022 - 25/10/2022 
+
+| Task | Type of work | Duration |
+| ------------- | ------------- | ------------- |
+| Software Requirement Elicitation documentation  |  Documentation | 3 hours |  
+| Software Use Cases documentation  |  Documentation | 2.5 hours | 
+| Software Use Cases mockups  |  Documentation | 2 hours-ongoing | 
+
+
+
