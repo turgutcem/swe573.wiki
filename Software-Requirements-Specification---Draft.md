@@ -75,7 +75,7 @@ Yes , they should be notified within the website and also an email must be sent 
 
 **Q14-** _Will there be any other kind of interactions between users?_ 
 
-They can be able to give an upvote or a downvote to a post .  
+They should be able to give an upvote or a downvote to a post .  
 
 # 2- Software Use Case Scenarios
 
