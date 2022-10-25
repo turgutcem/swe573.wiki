@@ -59,7 +59,23 @@ You search a word , it brings the comments , labels and posts including this wor
  
 **Q10-** _What about browse functionality?_ 
 
-Users should be able to browse topics, in our case , labels , so she/he can dive into one and see what other users published , according to the rule of reachability described above .  
+Users should be able to browse topics, in our case , labels , so she/he can dive into one and see what other users published , according to the rule of reachability described above . Our product should recommend topics and users according to the user's interest.   
+
+**Q11-** _Will users be able to follow topics/labels/tags?_ 
+
+Yes, they should be able to follow tags/topics so they can be informed and notified . 
+
+**Q12-** _How will a user register to the system?_  
+
+With an email and a password , and that's all . Whenever she/he needs , she/he should be able to reset password .  
+
+**Q13-** _Will users be notified after interactions, such as follow and comments?_ 
+
+Yes , they should be notified within the website and also an email must be sent to them .  
+
+
+
+
 
 
 
