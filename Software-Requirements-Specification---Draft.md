@@ -106,6 +106,11 @@ Turgut , unfortunately again , was bored and he was browsing through topic to to
 ### Timeline
 ![image](https://user-images.githubusercontent.com/65088256/198833126-707b3d70-d0b1-4660-86ac-ac0142a5d89c.png) 
 
+### Notification is clicked on timeline.
+
+![image](https://user-images.githubusercontent.com/65088256/198844356-2e0bd38e-4d68-4391-a9b5-6bcd7fb6f532.png)
+
+
 
 
  
