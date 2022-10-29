@@ -110,6 +110,11 @@ Turgut , unfortunately again , was bored and he was browsing through topic to to
 
 ![image](https://user-images.githubusercontent.com/65088256/198844356-2e0bd38e-4d68-4391-a9b5-6bcd7fb6f532.png)
 
+### Topics page
+
+![image](https://user-images.githubusercontent.com/65088256/198850760-98c28baa-e0e6-4b82-be0c-925b770c0938.png)
+
+
 
 
 
