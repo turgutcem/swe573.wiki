@@ -26,7 +26,15 @@ I was ill this week , so I did not study enough the complete the given tasks , s
 | ------------- | ------------- | ------------- |
 | Software Requirement Elicitation documentation  |  Documentation | 3 hours |  
 | Software Use Cases documentation  |  Documentation | 2.5 hours | 
-| Software Use Cases mockups  |  Documentation | 3 hours-ongoing | 
+| Software Use Cases mockups  |  Documentation | 3 hours| 
+
+### Week 4 : 25/10/2022 - 01/11/2022 
+
+| Task | Type of work | Duration |
+| ------------- | ------------- | ------------- |
+| Mockups  |  Documentation | 1 hours |  
+| UML Research  |  Research | 3 hours | 
+| SRS Documentation  |  Documentation | 2 hours | 
 
 
 
