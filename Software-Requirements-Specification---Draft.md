@@ -106,6 +106,10 @@ Turgut , unfortunately again , was bored and he was browsing through topic to to
 ### Timeline
 ![image](https://user-images.githubusercontent.com/65088256/198833126-707b3d70-d0b1-4660-86ac-ac0142a5d89c.png) 
 
+### Esports is written to searchbar and searched-posts under esports topic and comments include esports with different topic are both shown.
+
+![image](https://user-images.githubusercontent.com/65088256/198869470-e4e721c4-e96f-4580-9159-245541e18fe8.png)
+
 ### Notification is clicked on timeline.
 
 ![image](https://user-images.githubusercontent.com/65088256/198844356-2e0bd38e-4d68-4391-a9b5-6bcd7fb6f532.png)
