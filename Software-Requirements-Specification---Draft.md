@@ -118,6 +118,11 @@ Turgut , unfortunately again , was bored and he was browsing through topic to to
 
 ![image](https://user-images.githubusercontent.com/65088256/198867008-1c0e7cf2-8292-47cd-b477-b66617c79dd0.png)
 
+### Profile Page - Adding a post 
+
+![image](https://user-images.githubusercontent.com/65088256/198867456-76dc3e01-4d23-4ab2-b65d-a26e20625e5d.png)
+
+
 
 
 
