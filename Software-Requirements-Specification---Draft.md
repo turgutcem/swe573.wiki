@@ -116,8 +116,7 @@ Turgut , unfortunately again , was bored and he was browsing through topic to to
 
 ### Profile Page
 
-![image](https://user-images.githubusercontent.com/65088256/198866882-db454326-6daa-4686-b528-934d611e14ac.png)
-
+![image](https://user-images.githubusercontent.com/65088256/198867008-1c0e7cf2-8292-47cd-b477-b66617c79dd0.png)
 
 
 
