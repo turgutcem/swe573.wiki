@@ -34,7 +34,7 @@ I was ill this week , so I did not study enough the complete the given tasks , s
 | ------------- | ------------- | ------------- |
 | Mockups  |  Documentation | 1 hours |  
 | UML Research  |  Research | 3 hours | 
-| SRS Documentation  |  Documentation | 2 hours | 
+| SRS Documentation  |  Documentation | 0.5 hours | 
 
 
 
