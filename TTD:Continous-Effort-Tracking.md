@@ -18,7 +18,7 @@
 | Software Requirement Elicitation research  |  Research | 2 hours |
 | Software Requirement Elicitation documentation  |  Documentation | 1.5 hours |
 
-I was ill this week , so I did not study enough the complete the given tasks , so they become next week's task unfortunately .  
+I was ill this week , so I did not study enough the complete the given tasks , so they become next week's tasks unfortunately .  
 
 ### Week 3 : 18/10/2022 - 25/10/2022 
 
