@@ -44,7 +44,7 @@ No, not every content is reachable for users other than the publisher. Users who
 
 It means that a user let other user to follow herself/himself. This action lets the follower to see and do comments on what was published. 
 
-**Q8-** _So a user can either collect private content for themselves, or share them with their followers. What about search functionality? Does it bring the posts/labels/comments from the one's that we follow? _
+**Q8-** _So a user can either collect private content for themselves, or share them with their followers. What about search functionality? Does it bring the posts/labels/comments from the one's that we follow?_
 
 Search functionality , as stated in the question , can be used to search anything in the website . The result set of search can contain:  
 
