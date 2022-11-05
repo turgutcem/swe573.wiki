@@ -24,8 +24,9 @@ Our stakeholders want this software to solve the problems ordered below:
 | **Term** | **Definition** |
 | ------------- | ------------- | 
 | User| Those who registers to and uses our social media application. | 
-| GİBİ| The content shared by users called gibi , an acronym for "**g**ood **i**dea **b**ad **i**dea". |
+| GİBİ| The content shared by users called gibi , an acronym for "**g**ood **i**dea **b**ad **i**dea" or "**g**athered **i**nformation **b**y **i**nformant"  , choice is a matter of taste which we leave to our stakeholder.|
 | Topic| Each GİBİ is labeled with a topic related to it's content. | 
+| ------------- | ------------- | 
 
   
 
