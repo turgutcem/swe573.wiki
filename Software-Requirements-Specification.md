@@ -11,9 +11,26 @@ This software is a social media website for university professors and graduate s
 > 2. The **content** mentioned above is a form of information gathered from other social media sources in the form of URL , but exposed as our product's own format .  
 > 3. The **content**s collected from other sources should be **grouped** in a meaningful,structured way, in order to help those who **search** for a particular **content**, or **recommend contents** for those who are **browsing**. 
 
+
 Briefly , our product is a social media website where users bring information , turn them into a content , tag them so they can be found ,share them and interact with other users within the scope of the contents. 
 
-Our stakeholders want this software to solve 3 main problems: 
+Our stakeholders want this software to solve the problems ordered below: 
 > 1. There is no platform where users can gather information from other resources , then group and share them .
 > 2. The information in social media has no steady-state; it flows and it can be difficult to find them . The product also serves as a database for them .
-> 3. The user assigned labels/tags/hashtags are all around the social media ; yet there isn't any composite platform where you can find them all together . Our product will help to solve this issue .
+> 3. The user assigned labels/tags/hashtags are all around the social media ; yet there isn't any composite platform where you can find them all together . Our product will help to solve this issue .   
+
+## 1.3-Glossary  
+
+| **Term** | **Definition** |
+| ------------- | ------------- | 
+| User| Those who registers to and uses our social media application. | 
+| GİBİ| The content shared by users called gibi , an acronym for "**g**ood **i**dea **b**ad **i**dea". |
+| Topic| Each GİBİ is labeled with a topic related to it's content. | 
+
+  
+
+
+
+
+
+
