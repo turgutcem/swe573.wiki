@@ -42,7 +42,7 @@ The terms that has meaning related to this product's context are ordered below w
 * The system shall allow user to login with email and password.
 * The system shall send an email whenever user forgets his/her password, so user can renew his/her password.
 
-### 2.1.2- User Functionality
+### 2.1.2- User and Profile Functionality
 * The system shall allow each user to have it's own profile page.
 * The system shall allow users to modify their own credentials.
 * The system shall allow users to send a follow request to other users in order to interact.
@@ -52,16 +52,33 @@ The terms that has meaning related to this product's context are ordered below w
 * The system shall allow users to share content - which we call **GİBİ** and describe it's nature in the next part.
 
 ### 2.1.3- Content Functionality : **GİBİ**
-* **GİBİ** is the tweet of twitter , post of facebook etc. It is what it is shared . 
+* **GİBİ** is the tweet of twitter , post of facebook etc. It is what is shared . 
 * The system shall allow users to share **GİBİ**. Each **GİBİ** constitues of 5 parts : 
 > 1. **URL** part is where the resource of information is shown.
 > 2. **Comment** part is where user shares his/her own views about the information.
-> 3. **Privacy Description** part is where user configures who can view his/her posts.3 options are available:
+> 3. **Visibility Configuration** part is where user configures who can view his/her posts.Three options are available:
 >> 3.1. **Public** means GİBİs can be seen by anyone.  
 >> 3.2. **Default** means GİBİs can be seen only by followers.  
 >> 3.3. **Private** means GİBİs can not be seen other than user him/herself.
 > 4. **Preview** part is the exposed information once it is shared by user.
-> 5. **Topic** part what this **GİBİ** is about and where it will be grouped under.
+> 5. **Topic** part what this **GİBİ** is about and where it will be grouped under. 
+* **GİBİ**s will be shown both on timeline , on profile page and on topic pages based on user defined visibility configuration.
+* The system shall allow related users(those who) to comment on **GİBİ**s.
+
+### 2.1.4- Search Functionality
+* The system shall allow users to search for other users , topics and posts that are visible to them.
+* The system shall allow users to specify what exactly they search with user search , topic search and **GİBİ** search options.
+* The system shall allow users to do generic search without specifying the type(user,topic etc) they are searching.
+* The system shall allow users to specify date interval if they are searching for **GİBİ**s. 
+
+### 2.1.5- Recommendation and Browse Functionality
+* The system shall suggest users to follow.
+* The system shall suggest topics to follow.
+* The recommendations mentioned above should be shown on timeline.
+* Users shall be able to browse topic to topic , user to user that are shown on timeline.
+
+
+
 
 
 
