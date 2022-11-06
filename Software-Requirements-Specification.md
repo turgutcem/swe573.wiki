@@ -21,12 +21,28 @@ Our stakeholders want this software to solve the problems ordered below:
 
 ## 1.3-Glossary  
 
+The terms that has meaning related to this product's context are ordered below with definitions:
+
 | **Term** | **Definition** |
 | ------------- | ------------- | 
 | User| Those who registers to and uses our social media application. | 
-| GİBİ| The content shared by users called gibi , an acronym for "**g**ood **i**dea **b**ad **i**dea" or "**g**athered **i**nformation **b**y **i**nformant"  , choice is a matter of taste which we leave to our stakeholder.|
+| GİBİ| The content shared by users called gibi , an acronym for "**g**ood **i**dea **b**ad **i**dea" or "**g**athered **i**nformation **b**y **i**nformant"  . Choice of explanation for acronmy's meaning is a matter of taste, which we leave to our stakeholder.|
 | Topic| Each GİBİ is labeled with a topic related to it's content. | 
-| ------------- | ------------- | 
+|Timeline|It is the home page where information flows.|
+| Notification| Important messages that are delivered to user by our software. |  
+
+
+# 2- Software Requirements
+
+## 2.1- Functional Requirements 
+
+### 2.1.1- Registration and Login
+* The system shall allow newcomer to register with email and password.
+* The system shall send a verification email to newcoming user.
+* The system shall allow user to login with email and password.
+* The system shall send an email whenever user forgets his/her password, so user can renew his/her password.
+
+### 2.1.2- 
 
   
 
