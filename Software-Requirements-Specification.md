@@ -53,6 +53,15 @@ The terms that has meaning related to this product's context are ordered below w
 
 ### 2.1.3- Content Functionality : **GİBİ**
 * **GİBİ** is the tweet of twitter , post of facebook etc. It is what it is shared . 
+* The system shall allow users to share **GİBİ**. Each **GİBİ** constitues of 5 parts : 
+> 1. **URL** part is where the resource of information is shown.
+> 2. **Comment** part is where user shares his/her own views about the information.
+> 3. **Privacy Description** part is where user configures who can view his/her posts.3 options are available:
+>> 3.1. **Public** means GİBİs can be seen by anyone.  
+>> 3.2. **Default** means GİBİs can be seen only by followers.  
+>> 3.3. **Private** means GİBİs can not be seen other than user him/herself.
+> 4. **Preview** part is the exposed information once it is shared by user.
+> 5. **Topic** part what this **GİBİ** is about and where it will be grouped under.
 
 
 
