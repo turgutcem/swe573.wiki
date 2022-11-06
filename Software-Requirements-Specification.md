@@ -50,6 +50,9 @@ The terms that has meaning related to this product's context are ordered below w
  > 1. Accept and follow back
  > 2. Decline
 * The system shall allow users to share content - which we call **GİBİ** and describe it's nature in the next part.
+* The system shall **notify** users with **notifications** when one of the following happened:
+ > 1.Another user send a follow request 
+ > 2.Another user comments on his/her **GİBİ**
 
 ### 2.1.3- Content Functionality : **GİBİ**
 * **GİBİ** is the tweet of twitter , post of facebook etc. It is what is shared . 
@@ -77,7 +80,25 @@ The terms that has meaning related to this product's context are ordered below w
 * The system shall suggest users to follow.
 * The system shall suggest topics to follow.
 * The recommendations mentioned above should be shown on timeline.
-* Users shall be able to browse topic to topic , user to user that are shown on timeline.
+* Users shall be able to browse topic to topic , user to user that are shown on timeline. 
+
+### 2.1.6- Admin Functionality
+* The system shall allow admin to add and delete users.
+* The system shall allow admin to view all **GİBİ**s.
+* The system shall allow admin to relate one topic to another in order to improve search and browsing experience.
+
+## 2.2- Non-functional Requirements 
+### 2.2.1- System Requirements
+* The system shall be a web application.
+* The system shall use PostgreSQL as database.
+* The system shall be developped with Java 8 and Spring Framework.
+* The system shall be deployed on AWS.
+### 2.2.2- Performance
+* The system shall support upto 500 users per hour and must provide 6 second or less response time.
+### 2.2.3- Security
+* The system shall be secured from malicious attacks such as CSRF,CORS.
+* The system shall encrypt passwords in database.
+
 
 
 
