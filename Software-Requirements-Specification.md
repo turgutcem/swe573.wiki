@@ -64,6 +64,8 @@ The terms that has meaning related to this product's context are ordered below w
 > 5. **Topic** part what this **GİBİ** is about and where it will be grouped under. 
 * **GİBİ**s will be shown both on timeline , on profile page and on topic pages based on user defined visibility configuration.
 * The system shall allow related users(those who) to comment on **GİBİ**s.
+* The system shall group **GİBİ**s with the same topics under topic pages.
+* The system shall let related users upvote or downvote a **GİBİ**.
 
 ### 2.1.4- Search Functionality
 * The system shall allow users to search for other users , topics and posts that are visible to them.
