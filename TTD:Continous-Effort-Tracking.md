@@ -36,5 +36,14 @@ I was ill this week , so I did not study enough the complete the given tasks , s
 | UML Research  |  Research | 3 hours | 
 | SRS Documentation  |  Documentation | 0.5 hours | 
 
+### Week 5 : 01/11/2022 - 08/11/2022 
+
+| Task | Type of work | Duration |
+| ------------- | ------------- | ------------- | 
+| SRS Documentation  |  Documentation | 0.5 hours | 
+| Software Design | Design | 1.5 hours | 
+
+
+
 
 
