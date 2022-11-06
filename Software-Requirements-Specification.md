@@ -42,7 +42,20 @@ The terms that has meaning related to this product's context are ordered below w
 * The system shall allow user to login with email and password.
 * The system shall send an email whenever user forgets his/her password, so user can renew his/her password.
 
-### 2.1.2- 
+### 2.1.2- User Functionality
+* The system shall allow each user to have it's own profile page.
+* The system shall allow users to modify their own credentials.
+* The system shall allow users to send a follow request to other users in order to interact.
+* The system shall allow users to respond a follow request with 2 options:
+ > 1. Accept and follow back
+ > 2. Decline
+* The system shall allow users to share content - which we call **GİBİ** and describe it's nature in the next part.
+
+### 2.1.3- Content Functionality : **GİBİ**
+* **GİBİ** is the tweet of twitter , post of facebook etc. It is what it is shared . 
+
+
+
 
   
 
