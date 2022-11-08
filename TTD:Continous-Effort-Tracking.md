@@ -42,6 +42,7 @@ I was ill this week , so I did not study enough the complete the given tasks , s
 | ------------- | ------------- | ------------- | 
 | SRS Documentation  |  Documentation | 0.5 hours | 
 | Software Design | Design | 1.5 hours | 
+|Development of User Entity with login-logout-register operations|Development|3|
 
 
 
