@@ -48,9 +48,9 @@ I was ill this week , so I did not study enough the complete the given tasks , s
 
 | Task | Type of work | Duration |
 | ------------- | ------------- | ------------- | 
-|Development of User Entity with login-logout-register operations with new security configurations|Development|2|
-|Development of all entities|Development|4|
-|AWS DB Integration|Development|1|
+|Development of User Entity with login-logout-register operations with new security configurations|Development|2 hours|
+|Development of all entities|Development|4 hours|
+|AWS DB Integration|Development|1 hour|
 
 
 
