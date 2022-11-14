@@ -44,6 +44,21 @@ I was ill this week , so I did not study enough the complete the given tasks , s
 | Software Design | Design | 1.5 hours | 
 |Development of User Entity with login-logout-register operations|Development|3|
 
+### Week 6: 08/11/2022 - 15/11/2022
+
+| Task | Type of work | Duration |
+| ------------- | ------------- | ------------- | 
+|Development of User Entity with login-logout-register operations with new security configurations|Development|2|
+|Development of all entities|Development|4|
+|AWS DB Integration|Development|1|
+
+
+
+
+
+
+
+
 
 
 
