@@ -52,6 +52,21 @@ I was ill this week , so I did not study enough the complete the given tasks , s
 |Development of all entities|Development|4 hours|
 |AWS DB Integration|Development|1 hour|
 
+### Week 7: 15/11/2022 - 22/11/2022
+
+| Task | Type of work | Duration |
+| ------------- | ------------- | ------------- | 
+|Improvement of security structure with validations|Development|6 hours|
+|Development of frontend pages for login-logout-registration|Development|8 hours|
+|Development of entity related repository structures|Development|4 hours|
+
+### Week 8: 22/11/2022 - 29/11/2022
+
+| Task | Type of work | Duration |
+| ------------- | ------------- | ------------- | 
+|Development of selecting the gibis(post) that will be shown to each user|Development|6 hours|
+|Figuring out JSON back reference bug|Development|2 hours|
+
 
 
 
