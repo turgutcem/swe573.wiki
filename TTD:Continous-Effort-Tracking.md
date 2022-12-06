@@ -67,6 +67,15 @@ I was ill this week , so I did not study enough the complete the given tasks , s
 |Development of selecting the gibis(post) that will be shown to each user|Development|6 hours|
 |Figuring out JSON back reference bug|Development|2 hours|
 
+### Week 9: 29/11/2022 - 06/12/2022
+
+| Task | Type of work | Duration |
+| ------------- | ------------- | ------------- | 
+|Development of timeline features completely|Development|10 hours|
+|Development of username - password change settings with validations|Development|2 hours|
+|Development of topics backend |Development|2 hours|
+
+
 
 
 
