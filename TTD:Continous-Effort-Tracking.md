@@ -75,6 +75,17 @@ I was ill this week , so I did not study enough the complete the given tasks , s
 |Development of username - password change settings with validations|Development|2 hours|
 |Development of topics backend |Development|2 hours|
 
+### Week 10: 06/12/2022 - 13/12/2022
+
+| Task | Type of work | Duration |
+| ------------- | ------------- | ------------- | 
+|Dockerization|Deployment|1 hours|
+|Deployment to AWS|Deployment|2.5 hours|
+|Development of search functionalities|Development|9 hours-ongoing|
+|Development of pagination frontend functionality|Development|3 hours|
+
+
+
 
 
 
