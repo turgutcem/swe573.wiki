@@ -85,6 +85,16 @@ I was ill this week , so I did not study enough the complete the given tasks , s
 |Development of pagination frontend functionality|Development|3 hours|
 
 
+### Week 11: 13/12/2022 - 20/12/2022
+
+| Task | Type of work | Duration |
+| ------------- | ------------- | ------------- | 
+|Update Gibi Functionality|Development|3 hours|
+|Delete Gibi Functionality|Development|1.5 hours|
+|Development of search functionalities|Development|2 hours-ongoing|
+|Development of bookmark functionalities|Development|3 hours-ongoing|
+
+
 
 
 
