@@ -94,6 +94,16 @@ I was ill this week , so I did not study enough the complete the given tasks , s
 |Development of search functionalities|Development|2 hours-ongoing|
 |Development of bookmark functionalities|Development|3 hours-ongoing|
 
+### Week 12: 20/12/2022 - 27/12/2022
+
+| Task | Type of work | Duration |
+| ------------- | ------------- | ------------- | 
+|Development of bookmark functionalities|Development|1 hours|
+|Update Gibi Functionality|Bug|3 hours|
+|Delete Gibi Functionality|Bug|4 hours|
+|Development of search functionalities|Development|1.5 hours|
+|Deployment of full features|Deployment|2 hours|
+
 
 
 
