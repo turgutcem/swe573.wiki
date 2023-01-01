@@ -104,6 +104,15 @@ I was ill this week , so I did not study enough the complete the given tasks , s
 |Development of search functionalities|Development|1.5 hours|
 |Deployment of full features|Deployment|2 hours|
 
+### Week 12: 20/12/2022 - 27/12/2022
+
+| Task | Type of work | Duration |
+| ------------- | ------------- | ------------- | 
+|Improvement of search functionalities|Development|1.5 hours|
+|Encrypting Properties|Development|2 hours|
+|Deployment of full features|Deployment|3.5 hours|
+
+
 
 
 
