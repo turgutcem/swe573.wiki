@@ -109,8 +109,10 @@ I was ill this week , so I did not study enough the complete the given tasks , s
 | Task | Type of work | Duration |
 | ------------- | ------------- | ------------- | 
 |Improvement of search functionalities|Development|1.5 hours|
-|Encrypting Properties|Development|2 hours|
+|Encrypting Properties-Did not work|Development|4 hours|
 |Deployment of full features|Deployment|3.5 hours|
+|Project Report|Documentation|10 hours|
+
 
 
 
